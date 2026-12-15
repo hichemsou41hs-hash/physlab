@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#0F1C2E" />
+<title>تحميل «مختبر الفيزياء للبكالوريا»</title>
+<meta name="description" content="اضغط لتحميل التطبيق على هاتفك: تجارب فيزياء ثلاثية الأبعاد للسنة الثالثة ثانوي" />
+<meta property="og:title" content="تحميل «مختبر الفيزياء للبكالوريا»" />
+<meta property="og:description" content="اضغط هنا ليبدأ تحميل التطبيق على هاتفك" />
+<meta property="og:image" content="https://hichemsou41hs-hash.github.io/physlab/icons/icon-512.png" />
+<link rel="icon" href="../icons/favicon-64.png" />
+<style>
+*{box-sizing:border-box;margin:0}
+body{min-height:100vh;background:radial-gradient(circle at 50% 18%,#1C3352,#0F1C2E 70%);color:#E9F1F4;font:17px/1.75 Tajawal,"Segoe UI",system-ui,sans-serif;display:flex;justify-content:center;padding:28px 18px}
+main{width:100%;max-width:440px;text-align:center}
+img{width:112px;height:112px;border-radius:26px;box-shadow:0 8px 30px #0008}
+h1{font-size:25px;line-height:1.4;margin:16px 0 4px;color:#E8B56A}
+p.s{color:#b9cbd6}
+a.b{display:block;margin:20px 0 10px;padding:17px;border-radius:16px;background:#E8B56A;color:#0F1C2E;font-size:21px;font-weight:800;text-decoration:none}
+a.o{color:#8FD6E8}
+#st{min-height:30px;color:#8FD6E8}
+ol{list-style:none;padding:0;margin-top:18px;text-align:right;counter-reset:n}
+li{counter-increment:n;background:#ffffff10;border:1px solid #8fd6e833;border-radius:14px;padding:12px 56px 12px 14px;margin:10px 0;position:relative}
+li:before{content:counter(n);position:absolute;right:14px;top:13px;width:28px;height:28px;border-radius:50%;background:#8FD6E8;color:#0F1C2E;font-weight:800;text-align:center;line-height:29px}
+p.w{margin-top:20px;padding:12px;border-radius:14px;background:#a01e1ee0;border:2px solid #ff6b5e;font-weight:800;font-size:18px}
+b.d{display:inline-block;width:34px;height:34px;border-radius:50%;border:2px solid #E8B56A;color:#E8B56A;text-align:center;line-height:29px;font-size:22px}
+#fb li{font-size:19px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+  <img src="../icons/icon-192.png" alt="" />
+  <h1>مختبر الفيزياء للبكالوريا</h1>
+  <p class="s">تجارب ثلاثية الأبعاد على دروس السنة الثالثة ثانوي</p>
+
+  <section id="fb" hidden>
+    <p class="w">أنت داخل متصفح فايسبوك: التحميل لا يعمل هنا.</p>
+    <ol>
+      <li>اضغط <b>النقاط الثلاث</b> <b class="d">⋮</b> أعلى الشاشة.</li>
+      <li>اختر <b>«فتح في المتصفح»</b> أو <b dir="ltr">Ouvrir dans Chrome</b>.</li>
+      <li>يبدأ التحميل وحده في كروم.</li>
+    </ol>
+    <a class="b" id="go" href="#">أو اضغط هنا للفتح في كروم</a>
+  </section>
+
+  <section id="android">
+    <a class="b" id="dl" href="mokhtabar-physique.apk" download>⬇️ حمّل التطبيق</a>
+    <p id="st"></p>
+    <ol>
+      <li>عند انتهاء التحميل افتح الملف <b dir="ltr">mokhtabar-physique.apk</b> من إشعارات الهاتف أو من «التنزيلات».</li>
+      <li>إن طلب الهاتف الإذن، فعّل «السماح من هذا المصدر» ثم ارجع.</li>
+      <li>اضغط «تثبيت» ثم «فتح».</li>
+    </ol>
+  </section>
+
+  <section id="ios" hidden>
+    <a class="b" href="../">افتح التطبيق</a>
+    <p id="st2">الآيفون لا يحتاج إلى تحميل ملف:</p>
+    <ol>
+      <li>افتح هذا الرابط في متصفح <b>Safari</b> (من فايسبوك: النقاط الثلاث ⋯ ثم «فتح في Safari»).</li>
+      <li>اضغط زر المشاركة ⬆️ أسفل الشاشة.</li>
+      <li>اختر «إضافة إلى الشاشة الرئيسية».</li>
+    </ol>
+  </section>
+
+  <p class="s" id="pc" hidden>أنت على حاسوب: <a class="o" href="../">افتح التطبيق مباشرة في المتصفح</a>، أو افتح هذه الصفحة من هاتفك.</p>
+</main>
+<script>
+var ua = navigator.userAgent, $ = function (i) { return document.getElementById(i) }
+var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)
+var android = /Android/.test(ua)
+// Messenger, Facebook and Instagram open links in their own browser, which blocks downloads: go on in Chrome
+var inApp = android && /FBAN|FBAV|FB_IAB|FBIOS|Instagram|Messenger|; wv\)/.test(ua)
+if (ios) { $('android').hidden = true; $('ios').hidden = false }
+else if (!android) { $('pc').hidden = false }
+else if (inApp) {
+  var i = 'intent://' + location.host + location.pathname + '#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=' + encodeURIComponent(new URL('mokhtabar-physique.apk', location.href).href) + ';end'
+  $('go').href = i
+  $('android').hidden = true
+  $('fb').hidden = false
+  setTimeout(function () { location.href = i }, 400)
+} else {
+  $('st').textContent = 'بدأ التحميل… إن لم يبدأ اضغط الزر.'
+  setTimeout(function () { $('dl').click() }, 500)
+}
+</script>
+</body>
+</html>
